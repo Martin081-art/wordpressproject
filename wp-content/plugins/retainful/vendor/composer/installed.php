@@ -1,0 +1,41 @@
+<?php return array(
+    'root' => array(
+        'pretty_version' => 'dev-main',
+        'version' => 'dev-main',
+        'type' => 'library',
+        'install_path' => __DIR__ . '/../../',
+        'aliases' => array(),
+        'reference' => 'fe5b83bbf4586ba88121f8b6e82269df4e31ea8e',
+        'name' => 'retainful/woocommerce',
+        'dev' => false,
+    ),
+    'versions' => array(
+        'jaybizzle/crawler-detect' => array(
+            'pretty_version' => 'v1.3.9',
+            'version' => '1.3.9.0',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../jaybizzle/crawler-detect',
+            'aliases' => array(),
+            'reference' => '5edf2e43d9f42e5baa6f844826213257c247b309',
+            'dev_requirement' => false,
+        ),
+        'retainful/woocommerce' => array(
+            'pretty_version' => 'dev-main',
+            'version' => 'dev-main',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../../',
+            'aliases' => array(),
+            'reference' => 'fe5b83bbf4586ba88121f8b6e82269df4e31ea8e',
+            'dev_requirement' => false,
+        ),
+        'vlucas/valitron' => array(
+            'pretty_version' => 'v1.4.11',
+            'version' => '1.4.11.0',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../vlucas/valitron',
+            'aliases' => array(),
+            'reference' => 'fadce39f5f235755bb9794b2573af2d5bfcba85f',
+            'dev_requirement' => false,
+        ),
+    ),
+);

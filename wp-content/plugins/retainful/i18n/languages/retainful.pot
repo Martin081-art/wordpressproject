@@ -1,0 +1,986 @@
+# Copyright (C) 2026 Retainful
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Email Marketing for WordPress and WooCommerce - Retainful 1.0.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/retainful\n"
+"Last-Translator: retainful <support@retainful.com>\n"
+"Language-Team: retainful <support@retainful.com>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-05-06T04:21:16+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.10.0\n"
+"X-Domain: retainful\n"
+
+#. Plugin Name of the plugin
+#: retainful.php
+msgid "Email Marketing for WordPress and WooCommerce - Retainful"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: retainful.php
+msgid "https://www.retainful.com"
+msgstr ""
+
+#. Description of the plugin
+#: retainful.php
+msgid "Email marketing, newsletters for WordPress and WooCommerce. Send newsletters and campaigns, recover  abandoned carts, signup forms, and more"
+msgstr ""
+
+#. Author of the plugin
+#: retainful.php
+#: App/Controllers/Admin/Common.php:29
+#: App/Controllers/Admin/Label.php:39
+#: App/Controllers/Admin/Label.php:41
+msgid "Retainful"
+msgstr ""
+
+#: App/Controllers/Admin/Common.php:89
+#: App/Controllers/Admin/Common.php:140
+msgid "You do not have sufficient permissions to perform this action"
+msgstr ""
+
+#: App/Controllers/Admin/Common.php:96
+msgid "API key is required"
+msgstr ""
+
+#: App/Controllers/Admin/Common.php:110
+msgid "Failed to connect to Retainful"
+msgstr ""
+
+#: App/Controllers/Admin/Common.php:117
+msgid "Invalid response from Retainful"
+msgstr ""
+
+#: App/Controllers/Admin/Common.php:131
+msgid "Connected successfully"
+msgstr ""
+
+#: App/Controllers/Admin/Common.php:154
+msgid "Settings not saved!"
+msgstr ""
+
+#: App/Controllers/Admin/Common.php:161
+#: App/Controllers/Admin/Label.php:179
+#: App/Integrations/Integrations.php:138
+msgid "Settings saved successfully"
+msgstr ""
+
+#: App/Controllers/Admin/Common.php:189
+msgid "validation failed!"
+msgstr ""
+
+#: App/Controllers/Admin/Common.php:193
+msgid "This field"
+msgstr ""
+
+#. translators: 1. this field text 2. invalid status
+#: App/Controllers/Admin/Common.php:234
+msgid "%1$s contains invalid status(es): %2$s"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:47
+#: App/Controllers/Admin/Label.php:103
+msgid "Dashboard"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:48
+msgid "Settings"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:49
+msgid "Addons"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:52
+msgid "Integrations"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:53
+msgid "Turn on integrations for WooCommerce and any form plugins that you are using. Not seeing your Form plugin? "
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:54
+msgid "Contact our support"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:55
+msgid "https://www.retainful.com/support"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:56
+msgid "Enabled"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:57
+#: App/Controllers/Admin/Label.php:108
+msgid "Disabled"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:90
+#: App/Integrations/Integrations.php:48
+msgid "WooCommerce"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:91
+#: App/Integrations/Integrations.php:49
+msgid "WooCommerce integration to track abandoned carts & orders"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:92
+#: App/Integrations/Integrations.php:59
+msgid "WordPress"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:93
+#: App/Integrations/Integrations.php:60
+msgid "Core WordPress integration for form submissions and lead capture"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:94
+msgid "View Settings"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:98
+msgid "Email Marketing, Newsletters & Marketing Automation for WordPress & WooCommerce"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:99
+msgid "Grow your email lists. Automate cart recovery, order follow ups & lifecycle marketing with Retainful. Send beautiful email campaigns & newsletters."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:100
+msgid "Go to Retainful Dashboard"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:104
+msgid "Overview of your Retainful plugin and webhook statistics."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:105
+msgid "Total Webhooks"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:106
+msgid "Active"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:107
+msgid "Paused"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:109
+msgid "Plugin Name:"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:110
+msgid "Plugin Version:"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:111
+msgid "Retainful API connection status"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:112
+msgid "Connected"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:113
+msgid "Disconnected"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:114
+#: App/Controllers/Admin/Label.php:164
+msgid "Plugin Information"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:115
+msgid "Details about your Retainful plugin installation"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:118
+msgid "Save"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:119
+#: App/Controllers/Admin/Label.php:184
+msgid "Save Changes"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:120
+msgid "Event tracking options"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:121
+msgid "General Setting"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:122
+msgid "Enable Webhook Tracking"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:123
+msgid "Turning on this option will stop real-time tracking of order activities like order placement. Instead, the Retainful API will rely on WooCommerce's Webhooks to send the order information as a background task. Remember: WooCommerce uses the Scheduled Actions to execute webhooks in the background for this. So, make sure your cron setup is correct. If cron isn't working, order details won't reach Retainful API, and your workflow triggers won't work right."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:124
+msgid "Track zero value orders"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:125
+msgid "By default, orders with zero value (free) are not tracked. Turn this on only when your store needs it."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:126
+msgid "Fallback to WordPress Cron Job (Optional)"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:127
+msgid "Turn on this option to use WordPress Cron for processing events instead of the default WooCommerce Scheduled Actions. Only do this if your flows are not triggering as expected."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:128
+msgid "Track Product View"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:129
+msgid "Enable this option to track product view events. This will help you trigger flows based on product views and understand customer behavior better."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:131
+msgid "Order Status Settings"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:132
+msgid "Map Order Events To Corresponding Flow Triggers"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:133
+msgid "Map the order events to the right flow triggers. Change these options only when necessary."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:134
+msgid "NOTE: Checkout started event to track abandoned carts / checkouts is handled automatically. No manual mapping is required."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:135
+msgid "Placed order event triggers when order status changes to"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:136
+msgid "This event triggers the flow for Placed order NOTE: The customer may not have paid yet. See Order Paid trigger."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:137
+msgid "Paid order event triggers when order status changes to"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:138
+msgid "This event triggers the flow for Paid order."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:139
+msgid "Fulfilled order event triggers when order status changes to"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:140
+msgid "This event triggers the flow for Fulfilled order."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:141
+msgid "Refunded order event triggers when order status changes to"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:142
+msgid "This event triggers the flow for Refunded order."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:143
+msgid "Cancelled order event triggers when order status changes to"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:144
+msgid "This event triggers the flow for Cancelled order."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:145
+msgid "Select order statuses..."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:146
+msgid " On-Hold as Abandoned Cart"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:147
+msgid "Consider On-Hold order status as abandoned cart?"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:148
+msgid " Cancelled as Abandoned Cart"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:149
+msgid "Consider Cancelled order status as abandoned cart?\t"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:150
+msgid " failed as Abandoned Cart"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:151
+msgid "Consider failed order status as abandoned cart?\t"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:152
+msgid "Fix for Cart sync not working\t"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:153
+msgid "Enable this option only when you dont see your carts in Retainful dashboard"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:154
+msgid "Enable Signup Forms / Popups"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:155
+msgid "Enable this option if you are using the signup forms / popups in Retainful to build your audience list."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:156
+msgid "Email Marketing Consider"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:157
+msgid "The \"explicit\" option will add an opt-in checkbox at the checkout to capture the consent from customers."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:158
+msgid "Consent Type"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:159
+#: App/Controllers/Admin/Label.php:162
+msgid "Consent field position (in case of \"Explicit\" content type)"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:160
+msgid "Label for the opt-in checkbox"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:161
+msgid "SMS / Text / WhatsApp Message Consent"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:163
+msgid " Label for SMS / Text / WhatsApp opt-in checkbox"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:165
+msgid "IP Filters"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:166
+msgid "Exclude tracking events from select IP addresses"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:167
+msgid "Debug"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:168
+msgid "Do not enable this option unless you're troubleshooting"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:169
+msgid "Clear Cache"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:170
+msgid "Automatically clear cache when settings are saved"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:171
+msgid "Session handler\t"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:172
+msgid "Enable AfterPay payment gateway support (only enable this option if you installed AfterPay plugin) ?\t"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:173
+msgid "Enable this option if you are using the AfterPay payment gateway in your WooCommerce store."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:174
+msgid "Varnish Cache Compatibility\t"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:175
+msgid "Enable this compatibility if you are using a Varnish caching features from SiteGround, WPEngine or other similar hosting providers."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:176
+msgid "Yes"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:177
+msgid "NO"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:178
+msgid "Select..."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:180
+msgid "Failed to save settings"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:181
+msgid "Show less"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:182
+msgid "Learn more"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:183
+msgid "General Settings"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:185
+msgid "Manage cart synchronization and signup form settings"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:186
+msgid "Configure email marketing consent options to ensure GDPR compliance"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:187
+msgid "Configure marketing consent for sending SMS / Text / WhatsApp messages"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:188
+msgid "Advanced Settings"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:189
+msgid "IP Addresses (comma separated)"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:190
+msgid "192.168.1.1, 10.0.0.1"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:191
+msgid "Enter consent text"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:192
+msgid "Enter phone consent text"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:193
+msgid "Consent type"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:196
+msgid "Implicit"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:200
+msgid "Explicit"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:206
+msgid "After Billing Email"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:210
+#: App/Controllers/Admin/Label.php:220
+msgid "Checkout Terms and Conditions"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:216
+msgid "After Billing Phone"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:226
+msgid "WooCommerce Session ( Default)"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:230
+msgid "Cookie"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:235
+msgid "Marketing consent message is required"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:236
+msgid "Phone consent message is required"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:237
+msgid "Please enter API key"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:238
+msgid "Connected to Retainful successfully"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:239
+msgid "Failed to connect"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:240
+#: App/Controllers/Admin/Label.php:245
+msgid "WordPress Settings"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:241
+msgid "API Key Settings"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:242
+msgid "Enter your Retainful API key to connect your WordPress site"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:243
+msgid "Your site is connected to Retainful."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:244
+msgid "Enter your API key and click Connect to connect to Retainful."
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:273
+msgid "Pending"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:274
+msgid "On Hold"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:275
+msgid "Processing"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:276
+msgid "Completed"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:277
+msgid "Refunded"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:278
+msgid "Cancelled"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:279
+msgid "Failed"
+msgstr ""
+
+#: App/Controllers/Admin/Label.php:280
+msgid "Expired"
+msgstr ""
+
+#: App/Controllers/AjaxHooks.php:44
+msgid "Basic check failed"
+msgstr ""
+
+#: App/Controllers/AjaxHooks.php:53
+msgid "Method not exists"
+msgstr ""
+
+#: App/Controllers/AjaxHooks.php:63
+#: App/Controllers/Store/Popup.php:48
+msgid "An error occurred while processing your request"
+msgstr ""
+
+#: App/Controllers/AjaxHooks.php:94
+#: App/Controllers/AjaxHooks.php:103
+msgid "Invalid target action"
+msgstr ""
+
+#: App/Controllers/AjaxHooks.php:113
+msgid "Method does not exist"
+msgstr ""
+
+#: App/Controllers/AjaxHooks.php:133
+msgid "Unable to execute request"
+msgstr ""
+
+#: App/Controllers/Payloads/Orders.php:412
+msgid "Order recovered by Retainful."
+msgstr ""
+
+#: App/Controllers/Payloads/Orders.php:496
+msgid "Fee"
+msgstr ""
+
+#: App/Controllers/RestApi.php:421
+#: App/Controllers/RestApi.php:974
+msgid "Rate limit exceeded"
+msgstr ""
+
+#: App/Controllers/RestApi.php:470
+#: App/Controllers/RestApi.php:545
+msgid "Successfully performed handshake"
+msgstr ""
+
+#: App/Controllers/RestApi.php:476
+#: App/Controllers/RestApi.php:552
+msgid "Error occurred while performing handshake"
+msgstr ""
+
+#: App/Controllers/RestApi.php:510
+msgid "Hash verification failed"
+msgstr ""
+
+#: App/Controllers/RestApi.php:534
+msgid "Failed to register webhooks"
+msgstr ""
+
+#: App/Controllers/RestApi.php:577
+#: App/Controllers/RestApi.php:632
+msgid "disconnected"
+msgstr ""
+
+#: App/Controllers/RestApi.php:582
+msgid "Error occurred while disconnecting WordPress"
+msgstr ""
+
+#: App/Controllers/RestApi.php:611
+msgid "Basic Validation Failed"
+msgstr ""
+
+#: App/Controllers/RestApi.php:637
+msgid "Error occurred while disconnecting Yuko"
+msgstr ""
+
+#: App/Controllers/RestApi.php:712
+msgid "Error occurred while fetching store data"
+msgstr ""
+
+#: App/Controllers/RestApi.php:739
+msgid "WooCommerce is installed and activated."
+msgstr ""
+
+#: App/Controllers/RestApi.php:740
+msgid "WooCommerce is not installed or not activated."
+msgstr ""
+
+#: App/Controllers/RestApi.php:746
+msgid "Error occurred while checking WooCommerce status"
+msgstr ""
+
+#: App/Controllers/RestApi.php:758
+msgid "WooCommerce is not active"
+msgstr ""
+
+#: App/Controllers/RestApi.php:801
+#: App/Controllers/Store/Popup.php:37
+msgid "Coupon code is required"
+msgstr ""
+
+#: App/Controllers/RestApi.php:809
+msgid "Coupon code already exists"
+msgstr ""
+
+#: App/Controllers/RestApi.php:818
+msgid "Invalid discount_type"
+msgstr ""
+
+#: App/Controllers/RestApi.php:874
+msgid "Invalid date_expires format"
+msgstr ""
+
+#: App/Controllers/RestApi.php:895
+msgid "Coupon save returned false/0"
+msgstr ""
+
+#: App/Controllers/RestApi.php:950
+msgid "Error occurred while creating the custom coupon"
+msgstr ""
+
+#: App/Controllers/RestApi.php:997
+msgid "updated successfully"
+msgstr ""
+
+#: App/Controllers/RestApi.php:1005
+msgid "Failed to update the data"
+msgstr ""
+
+#: App/Controllers/RestApi.php:1017
+msgid "Error occurred while updating options"
+msgstr ""
+
+#: App/Controllers/Store/Common.php:188
+#: App/Controllers/Store/Common.php:193
+msgid "(optional)"
+msgstr ""
+
+#: App/Controllers/Store/Popup.php:30
+msgid "Security verification failed"
+msgstr ""
+
+#: App/Controllers/Store/Popup.php:43
+msgid "Coupon code added to session"
+msgstr ""
+
+#: App/Controllers/Store/RecreateCart.php:90
+msgid "Customer visited Retainful order recovery URL."
+msgstr ""
+
+#: App/Controllers/Webhook.php:139
+#: App/Controllers/Webhook.php:218
+msgid "Retainful Product Updated"
+msgstr ""
+
+#: App/Controllers/Webhook.php:140
+#: App/Controllers/Webhook.php:219
+msgid "Retainful Product Deleted"
+msgstr ""
+
+#: App/Controllers/Webhook.php:141
+msgid "Retainful Product viewed"
+msgstr ""
+
+#: App/Controllers/Webhook.php:144
+#: App/Controllers/Webhook.php:223
+msgid "Retainful Category Deleted"
+msgstr ""
+
+#: App/Controllers/Webhook.php:147
+#: App/Controllers/Webhook.php:227
+msgid "Retainful checkout started"
+msgstr ""
+
+#: App/Controllers/Webhook.php:148
+#: App/Controllers/Webhook.php:228
+msgid "Retainful Order Placed"
+msgstr ""
+
+#: App/Controllers/Webhook.php:149
+#: App/Controllers/Webhook.php:229
+msgid "Retainful Order Fulfilled"
+msgstr ""
+
+#: App/Controllers/Webhook.php:150
+#: App/Controllers/Webhook.php:230
+msgid "Retainful Order Paid"
+msgstr ""
+
+#: App/Controllers/Webhook.php:151
+#: App/Controllers/Webhook.php:231
+msgid "Retainful Order Status Cancelled"
+msgstr ""
+
+#: App/Controllers/Webhook.php:152
+#: App/Controllers/Webhook.php:232
+msgid "Retainful Order Status Refunded"
+msgstr ""
+
+#: App/Controllers/Webhook.php:217
+msgid "Retainful Product Created"
+msgstr ""
+
+#: App/Controllers/Webhook.php:220
+msgid "Retainful Product Viewed"
+msgstr ""
+
+#: App/Controllers/Webhook.php:222
+msgid "Retainful Category Created"
+msgstr ""
+
+#: App/Controllers/Webhook.php:504
+msgid "Security check failed."
+msgstr ""
+
+#: App/Controllers/Webhook.php:508
+msgid "Product View track disabled."
+msgstr ""
+
+#: App/Controllers/Webhook.php:516
+msgid "Invalid parameters."
+msgstr ""
+
+#: App/Controllers/Webhook.php:800
+msgid "Webhook/Scheduled action function is not available"
+msgstr ""
+
+#: App/Controllers/Webhook.php:813
+msgid "Cart sync still running"
+msgstr ""
+
+#: App/Controllers/Webhook.php:829
+msgid "Webhook is not active"
+msgstr ""
+
+#: App/Controllers/Webhook.php:847
+msgid "Security check failed"
+msgstr ""
+
+#: App/Controllers/Webhook.php:907
+msgid "Cart is not valid to track"
+msgstr ""
+
+#: App/Controllers/Webhook.php:916
+msgid "Email is not valid"
+msgstr ""
+
+#: App/Controllers/Webhook.php:928
+msgid "Track ID or header ID is not valid"
+msgstr ""
+
+#: App/Controllers/Webhook.php:970
+msgid "Cart sync completed successfully"
+msgstr ""
+
+#: App/Helpers/Auth.php:75
+msgid "You do not have permission to access this resource."
+msgstr ""
+
+#: App/Helpers/Customer.php:604
+msgid "Note: Auto-login disabled when recreating cart for WordPress Admin account. Checking out as guest."
+msgstr ""
+
+#: App/Helpers/Dispatch.php:30
+msgid "Action scheduler functions not available"
+msgstr ""
+
+#: App/Helpers/Dispatch.php:38
+msgid "Invalid callback function"
+msgstr ""
+
+#. translators: 1. action hook
+#: App/Helpers/Dispatch.php:63
+msgid "Action executed via scheduled action: %s"
+msgstr ""
+
+#. translators: 1. action hook
+#: App/Helpers/Dispatch.php:65
+msgid "Action executed directly: %s"
+msgstr ""
+
+#. translators: 1. error message
+#: App/Helpers/Dispatch.php:73
+msgid "Error executing action: %s"
+msgstr ""
+
+#. translators: 1. action hook
+#: App/Helpers/Dispatch.php:88
+msgid "Action scheduled: %s"
+msgstr ""
+
+#. translators: %s: retry timing
+#: App/Helpers/RateLimiter.php:203
+msgid "Rate limit exceeded. Please try again in %s seconds."
+msgstr ""
+
+#: App/Integrations/Integrations.php:130
+#: App/Integrations/Integrations.php:167
+msgid "Integration not found"
+msgstr ""
+
+#: App/Integrations/Integrations.php:135
+msgid "Integration does not support settings"
+msgstr ""
+
+#: App/Integrations/Integrations.php:162
+msgid "Integration key required"
+msgstr ""
+
+#: App/Integrations/WPForms/Retainful.php:310
+#: App/Integrations/WPForms/Retainful.php:909
+msgid "API Key is required."
+msgstr ""
+
+#: App/Integrations/WPForms/Retainful.php:314
+#: App/Integrations/WPForms/Retainful.php:912
+msgid "Account nickname is required."
+msgstr ""
+
+#: App/Integrations/WPForms/Retainful.php:367
+msgid "Account not found."
+msgstr ""
+
+#: App/Integrations/WPForms/Retainful.php:380
+msgid "API key not available."
+msgstr ""
+
+#: App/Integrations/WPForms/Retainful.php:521
+msgid "Could not retrieve lists."
+msgstr ""
+
+#: App/Integrations/WPForms/Retainful.php:655
+#: App/Integrations/WPForms/Retainful.php:656
+msgid "List Fields"
+msgstr ""
+
+#: App/Integrations/WPForms/Retainful.php:656
+msgid "Available Form Fields"
+msgstr ""
+
+#: App/Integrations/WPForms/Retainful.php:667
+#: App/Integrations/WPForms/Retainful.php:705
+msgid "— Select —"
+msgstr ""
+
+#: App/Integrations/WPForms/Retainful.php:668
+msgid "Default No"
+msgstr ""
+
+#: App/Integrations/WPForms/Retainful.php:669
+msgid "Default Yes"
+msgstr ""
+
+#: App/Integrations/WPForms/Retainful.php:686
+msgid "— None —"
+msgstr ""
+
+#. translators: %d: Maximum number of metadata fields allowed.
+#: App/Integrations/WPForms/Retainful.php:700
+msgid "Select up to %d fields."
+msgstr ""
+
+#: App/Integrations/WPForms/Retainful.php:859
+msgid "Retainful (from plugin)"
+msgstr ""
+
+#: App/Integrations/WPForms/Retainful.php:878
+msgid "Enter your Retainful API key. You can find it in Retainful Settings > Integrations."
+msgstr ""
+
+#: App/Integrations/WPForms/Retainful.php:883
+#: App/Integrations/WPForms/WPForms.php:78
+msgid "API Key"
+msgstr ""
+
+#: App/Integrations/WPForms/Retainful.php:887
+msgid "Account Nickname"
+msgstr ""
+
+#: App/Integrations/WPForms/Retainful.php:904
+msgid "You do not have permission"
+msgstr ""
+
+#: App/Integrations/WPForms/WPForms.php:79
+msgid "Enter your Retainful API key to sync WPForms submissions to Retainful contact lists."
+msgstr ""
+
+#: App/Integrations/WPForms/WPForms.php:80
+msgid "Enter your Retainful API key"
+msgstr ""
+
+#: App/Integrations/WPForms/WPForms.php:85
+msgid "Enable Integration"
+msgstr ""
+
+#: App/Integrations/WPForms/WPForms.php:86
+msgid "Turn on to sync WPForms submissions to Retainful when forms are submitted."
+msgstr ""

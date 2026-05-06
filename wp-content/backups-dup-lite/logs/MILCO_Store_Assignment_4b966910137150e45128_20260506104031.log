@@ -1,0 +1,75 @@
+********************************************************************************
+DUPLICATOR-LITE PACKAGE-LOG: May 6, 2026 10:41 am
+NOTICE: Do NOT post to public sites or forums 
+********************************************************************************
+VERSION:	1.5.16
+WORDPRESS:	6.9.4
+PHP INFO:	8.2.29 | SAPI: cgi-fcgi
+SERVER:		nginx/1.26.1 
+PHP TIME LIMIT: (0) no time limit imposed 
+PHP MAX MEMORY: 4294967296 (256M default) 
+MEMORY STACK: 44MB
+
+********************************************************************************
+DATABASE:
+********************************************************************************
+BUILD MODE:   PHP(query limit - 100)
+MYSQLTIMEOUT: 5000
+MYSQLDUMP:    Is Supported
+TABLES: total:57 | filtered:0 | create:57
+FILTERED: []
+SQL CREATED: MILCO_Store_Assignment_4b966910137150e45128_20260506104031_database.sql
+SQL FILE SIZE: 2.98MB (3126568)
+SQL FILE TIME: 2026-05-06 10:41:09
+SQL RUNTIME: 0.41 sec.
+
+********************************************************************************
+ARCHIVE (ZIP):
+********************************************************************************
+ARCHIVE DIR:  C:/Users/user/Local Sites/milco-store/app/public
+ARCHIVE FILE: MILCO_Store_Assignment_4b966910137150e45128_20260506104031_archive.zip
+FILTERS: *OFF*
+DIRS:
+	not set
+FILES:
+	not set
+EXTS:  not set
+----------------------------------------
+COMPRESSING
+SIZE:	251.97MB
+STATS:	Dirs 3,048 | Files 15,887
+SQL ADDED: MILCO_Store_Assignment_4b966910137150e45128_20260506104031_database.sql
+ZipArchive Object
+(
+    [lastId] => 18934
+    [status] => 0
+    [statusSys] => 0
+    [numFiles] => 18935
+    [filename] => C:\Users\user\Local Sites\milco-store\app\public\wp-content\backups-dup-lite\tmp\MILCO_Store_Assignment_4b966910137150e45128_20260506104031_archive.zip
+    [comment] => 
+)
+
+FILE ADDED TO ZIP: 18934
+COMPRESSION RESULT: '1'
+COMPRESSED SIZE: 86.65MB
+ARCHIVE RUNTIME: 213.20 sec.
+MEMORY STACK: 50MB
+building installer
+ARCHIVE CONSISTENCY TEST: PASS
+
+********************************************************************************
+INTEGRITY CHECKS:
+********************************************************************************
+SQL FILE: 2.98MB
+INSTALLER FILE: 73.49KB
+ARCHIVE FILE: 88.73MB 
+EXPECTED FILE/DIRECTORY COUNT: 18,935
+ACTUAL FILE/DIRECTORY COUNT: 18,934
+ARCHIVE CONSISTENCY TEST: Pass
+
+********************************************************************************
+RECORD ID:[1]
+TOTAL PROCESS RUNTIME: 216.71 sec.
+PEAK PHP MEMORY USED: 50MB
+DONE PROCESSING => MILCO_Store_Assignment May 6, 2026 10:44 am
+

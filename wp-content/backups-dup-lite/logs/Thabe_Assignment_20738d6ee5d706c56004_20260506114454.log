@@ -1,0 +1,75 @@
+********************************************************************************
+DUPLICATOR-LITE PACKAGE-LOG: May 6, 2026 11:45 am
+NOTICE: Do NOT post to public sites or forums 
+********************************************************************************
+VERSION:	1.5.16
+WORDPRESS:	6.9.4
+PHP INFO:	8.2.29 | SAPI: cgi-fcgi
+SERVER:		nginx/1.26.1 
+PHP TIME LIMIT: (0) no time limit imposed 
+PHP MAX MEMORY: 4294967296 (256M default) 
+MEMORY STACK: 46MB
+
+********************************************************************************
+DATABASE:
+********************************************************************************
+BUILD MODE:   PHP(query limit - 100)
+MYSQLTIMEOUT: 5000
+MYSQLDUMP:    Is Supported
+TABLES: total:57 | filtered:0 | create:57
+FILTERED: []
+SQL CREATED: Thabe_Assignment_20738d6ee5d706c56004_20260506114454_database.sql
+SQL FILE SIZE: 3.09MB (3236728)
+SQL FILE TIME: 2026-05-06 11:45:10
+SQL RUNTIME: 0.65 sec.
+
+********************************************************************************
+ARCHIVE (ZIP):
+********************************************************************************
+ARCHIVE DIR:  C:/Users/user/Local Sites/milco-store/app/public
+ARCHIVE FILE: Thabe_Assignment_20738d6ee5d706c56004_20260506114454_archive.zip
+FILTERS: *OFF*
+DIRS:
+	not set
+FILES:
+	not set
+EXTS:  not set
+----------------------------------------
+COMPRESSING
+SIZE:	251.97MB
+STATS:	Dirs 3,048 | Files 15,890
+SQL ADDED: Thabe_Assignment_20738d6ee5d706c56004_20260506114454_database.sql
+ZipArchive Object
+(
+    [lastId] => 18937
+    [status] => 0
+    [statusSys] => 0
+    [numFiles] => 18938
+    [filename] => C:\Users\user\Local Sites\milco-store\app\public\wp-content\backups-dup-lite\tmp\Thabe_Assignment_20738d6ee5d706c56004_20260506114454_archive.zip
+    [comment] => 
+)
+
+FILE ADDED TO ZIP: 18937
+COMPRESSION RESULT: '1'
+COMPRESSED SIZE: 86.66MB
+ARCHIVE RUNTIME: 287.45 sec.
+MEMORY STACK: 50MB
+building installer
+ARCHIVE CONSISTENCY TEST: PASS
+
+********************************************************************************
+INTEGRITY CHECKS:
+********************************************************************************
+SQL FILE: 3.09MB
+INSTALLER FILE: 73.49KB
+ARCHIVE FILE: 88.75MB 
+EXPECTED FILE/DIRECTORY COUNT: 18,938
+ACTUAL FILE/DIRECTORY COUNT: 18,937
+ARCHIVE CONSISTENCY TEST: Pass
+
+********************************************************************************
+RECORD ID:[2]
+TOTAL PROCESS RUNTIME: 291.63 sec.
+PEAK PHP MEMORY USED: 50MB
+DONE PROCESSING => Thabe_Assignment May 6, 2026 11:50 am
+
